@@ -1,6 +1,6 @@
 # Velina Beauty
 
-Product catalogue and admin panel for a beauty and accessories store. Built with Laravel 10 and PHP 8.1.
+Online store for beauty accessories and beauty devices. Customers browse the catalogue and buy through the website, with checkout over WhatsApp. Built with Laravel 10 and PHP 8.1.
 
 ## Features
 
